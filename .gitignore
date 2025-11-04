@@ -1,0 +1,19 @@
+# Credenciales sensibles
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.python-version
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+```
+
+# Imágenes de prueba 
+
+test_images/
